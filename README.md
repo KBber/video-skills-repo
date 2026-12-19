@@ -1,5 +1,11 @@
 # video-skills
 
+**视频工具集 · Video skills**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，用 Python 校验技能目录。
+
+从 [`tools/validate_skills.py`](tools/validate_skills.py) 开始。验证技能清单，安装前确认目标客户端和已有同名目录。 [协作与版本规范](AGENTS.md)
+
 把 5 套视频类 Agent Skills 打包成可一键部署的仓库：克隆或一行命令，即可把 26 个技能装进本机 MiniMax Code（以及任何兼容 Agent Skills 规范的 Agent）。
 
 | 合集 | 定位 | 技能数 | 上游 |
